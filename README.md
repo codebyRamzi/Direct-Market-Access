@@ -146,13 +146,6 @@ This project is designed for scalable development:
 3. **Performance**: Lazy loading and optimized queries
 4. **Modular**: Easy to add new features and integrations
 
-## About
-
-**Developer**: Lokesh Chapate  
-**Email**: lokeshchapate725@gmail.com  
-**Phone**: 9902279352
-
-Building technology solutions to empower farmers and create transparent, fair marketplaces for agricultural produce.
 
 ## License
 
